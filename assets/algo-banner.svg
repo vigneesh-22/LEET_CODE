@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270">
+  <defs>
+    <linearGradient id="lcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="lcGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="270" rx="16" fill="url(#lcBg)"/>
+  <rect x="0" y="0" width="920" height="4" rx="2" fill="url(#lcGrad)"/>
+
+  <!-- Left Info -->
+  <g transform="translate(46, 46)">
+    <rect x="0" y="0" width="176" height="24" rx="12" fill="#291d0e" stroke="#f59e0b" stroke-width="1"/>
+    <text x="88" y="16" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" fill="#fde68a">JAVA (33) · C++ (1) · DSA</text>
+
+    <text x="0" y="74" font-family="system-ui,-apple-system,sans-serif" font-size="44" font-weight="800" fill="#f8fafc">
+      Leet<tspan fill="url(#lcGrad)">Code</tspan> Vault
+    </text>
+    <text x="0" y="106" font-family="system-ui,-apple-system,sans-serif" font-size="16" fill="#cbd5e1">Structured Algorithmic Problem Solutions</text>
+    <text x="0" y="132" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#94a3b8">26 Easy · 8 Medium · Arrays, Strings, Bit Math, Binary Search</text>
+
+    <g transform="translate(0, 158)" font-family="ui-monospace,Menlo,monospace" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="98" height="28" rx="6" fill="#052e16" stroke="#22c55e"/>
+      <text x="49" y="18" text-anchor="middle" fill="#4ade80">Easy: 26</text>
+
+      <rect x="110" y="0" width="114" height="28" rx="6" fill="#291d0e" stroke="#f59e0b"/>
+      <text x="167" y="18" text-anchor="middle" fill="#fbbf24">Medium: 8</text>
+
+      <rect x="236" y="0" width="106" height="28" rx="6" fill="#1e293b" stroke="#38bdf8"/>
+      <text x="289" y="18" text-anchor="middle" fill="#7dd3fc">Total: 34</text>
+    </g>
+  </g>
+
+  <!-- Right Animated Algorithm Bars -->
+  <g transform="translate(560, 48)">
+    <rect width="316" height="174" rx="12" fill="#090d13" stroke="#30363d" stroke-width="1.2"/>
+    <text x="18" y="26" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8b949e">O(log n) / O(n) pattern visualizer</text>
+
+    <!-- Bars -->
+    <g transform="translate(26, 150)">
+      <rect x="0"   y="-42" width="22" height="42" rx="4" fill="#334155"><animate attributeName="height" values="42;84;30;42" dur="3.0s" repeatCount="indefinite"/><animate attributeName="y" values="-42;-84;-30;-42" dur="3.0s" repeatCount="indefinite"/></rect>
+      <rect x="30"  y="-78" width="22" height="78" rx="4" fill="#38bdf8"><animate attributeName="height" values="78;38;96;78" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="-78;-38;-96;-78" dur="2.6s" repeatCount="indefinite"/></rect>
+      <rect x="60"  y="-54" width="22" height="54" rx="4" fill="#334155"><animate attributeName="height" values="54;104;46;54" dur="3.2s" repeatCount="indefinite"/><animate attributeName="y" values="-54;-104;-46;-54" dur="3.2s" repeatCount="indefinite"/></rect>
+      <rect x="90"  y="-108" width="22" height="108" rx="4" fill="#fbbf24"><animate attributeName="height" values="108;62;112;108" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="-108;-62;-112;-108" dur="2.4s" repeatCount="indefinite"/></rect>
+      <rect x="120" y="-66" width="22" height="66" rx="4" fill="#22c55e"><animate attributeName="height" values="66;96;40;66" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-66;-96;-40;-66" dur="2.8s" repeatCount="indefinite"/></rect>
+      <rect x="150" y="-92" width="22" height="92" rx="4" fill="#334155"><animate attributeName="height" values="92;48;82;92" dur="3.1s" repeatCount="indefinite"/><animate attributeName="y" values="-92;-48;-82;-92" dur="3.1s" repeatCount="indefinite"/></rect>
+      <rect x="180" y="-48" width="22" height="48" rx="4" fill="#f97316"><animate attributeName="height" values="48;90;58;48" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="-48;-90;-58;-48" dur="2.5s" repeatCount="indefinite"/></rect>
+      <rect x="210" y="-84" width="22" height="84" rx="4" fill="#334155"><animate attributeName="height" values="84;52;102;84" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="-84;-52;-102;-84" dur="2.9s" repeatCount="indefinite"/></rect>
+      <rect x="240" y="-110" width="22" height="110" rx="4" fill="#a78bfa"><animate attributeName="height" values="110;74;98;110" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="-110;-74;-98;-110" dur="2.7s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>
